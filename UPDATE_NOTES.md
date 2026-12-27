@@ -188,3 +188,12 @@ Gallery section added: navigation link, responsive gallery grid, image lightbox,
 ### WhatsApp form redirect fix
 - Restored the enquiry form submit handler that was accidentally removed during cleanup.
 - The form now redirects the current tab to the WhatsApp deep link instead of using a popup, avoiding mobile popup blocking.
+
+
+### Site refresh (December 2026)
+- Rebuilt the page, styles and script in a playful, doodle-led style, as the academy asked. Some notes above describe sections and effects that no longer exist.
+- Learning Path and Quick Help are now part of the class picker, which also fills in the enquiry form.
+- The two illustrated teacher portraits are still placeholders. Replace `assets/web/vaanshika-480.webp` and `assets/web/himaya-440.webp`, then remove their "Illustrated portrait" captions in `index.html`.
+- Photos on the page are web-sized copies in `assets/web/`. The originals are still in `assets/`.
+- Fonts are served from `assets/fonts/` instead of Google.
+- After changing `styles.css` or `script.js`, raise the `?v=` number beside it in `index.html`, so returning visitors don't get their saved old copy.
