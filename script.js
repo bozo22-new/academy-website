@@ -156,7 +156,7 @@ form.addEventListener("submit", (event) => {
 
   const value = (key) => form.elements[key].value.trim();
   const message =
-    `Hello Lalitha Sree Academy,\n\n` +
+    `Hello Lalitha Shree Academy,\n\n` +
     `I would like to enquire about tuition.\n\n` +
     `Name: ${value("name")}\n` +
     `Student class: ${value("program")}\n` +

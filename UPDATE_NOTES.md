@@ -1,4 +1,4 @@
-# Lalitha Sree Academy — Website Update
+# Lalitha Shree Academy — Website Update
 
 This package contains the updated static website for GitHub Pages.
 

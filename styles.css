@@ -412,9 +412,13 @@ footer .footer-meta { margin-top: 8px; font: 400 16px/24px "Nunito", sans-serif;
   .viewer-prev { left: calc(50% - 56px); }
   .viewer-next { right: calc(50% - 56px); }
 }
+@media (max-width: 385px) {
+  .menu-toggle span { display: none; }
+}
 @media (max-width: 350px) {
+  .brand { font-size: 16px; }
+  .garden .doodle { width: 48px; height: 48px; }
   h1 { font-size: 38px; }
   .contact-list strong { font-size: 16px; }
-  .menu-toggle span { display: none; }
   .class-name { font-size: 16px; }
 }
